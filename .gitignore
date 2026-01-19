@@ -27,3 +27,16 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled files
+*.class
+out/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
